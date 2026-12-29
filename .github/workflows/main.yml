@@ -11,6 +11,7 @@ jobs:
         with:
           node-version: 24
       - run: npm ci
+      - run: npx playwright-core install --with-deps --only-shell chromium
       - run: npm run dev:prepare
       - run: npm run coverage
       - uses: codecov/codecov-action@v7
