@@ -60,6 +60,7 @@
     "commit-and-tag-version": "^13.0.0",
     "eslint": "^10.0.0",
     "nuxt": "^4.0.0",
+    "playwright-core": "^1.66.1",
     "vitest": "^4.0.0",
     "vue-tsc": "^3.0.0"
   }

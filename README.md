@@ -245,6 +245,8 @@ function reportError() {
 1. Clone this repository
 2. Install dependencies using `npm install`
 3. Start development server using `npm run dev`
+4. Install the test browser using `npx playwright-core install chromium`
+5. Run the tests using `npm test`
 
 ## License
 
